@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds of this fork get a distinct name so they're not confused with the upstream release -->
+<resources>
+    <string name="app_name" translatable="false">Transdrone Dev</string>
+</resources>
