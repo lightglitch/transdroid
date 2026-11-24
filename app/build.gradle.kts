@@ -51,6 +51,12 @@ android {
     }
 
     buildTypes {
+        // Debug builds install side by side with the signed upstream release (own package id),
+        // and carry a "Dev" app name via src/fullDebug and src/liteDebug so the two are easy to tell apart
+        debug {
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
